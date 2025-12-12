@@ -1,0 +1,133 @@
+[
+  {
+    "id": 1,
+    "date": "2024-01-15T08:30:00",
+    "heartRate": 72,
+    "temperature": 36.5,
+    "oxygen": 98,
+    "stressScore": 32,
+    "status": "normal"
+  },
+  {
+    "id": 2,
+    "date": "2024-01-15T09:00:00",
+    "heartRate": 75,
+    "temperature": 36.6,
+    "oxygen": 97,
+    "stressScore": 38,
+    "status": "normal"
+  },
+  {
+    "id": 3,
+    "date": "2024-01-15T10:15:00",
+    "heartRate": 68,
+    "temperature": 36.4,
+    "oxygen": 99,
+    "status": "normal"
+  },
+  {
+    "id": 4,
+    "date": "2024-01-15T11:30:00",
+    "heartRate": 82,
+    "temperature": 36.7,
+    "oxygen": 96,
+    "stressScore": 45,
+    "status": "warning"
+  },
+  {
+    "id": 5,
+    "date": "2024-01-15T14:00:00",
+    "heartRate": 70,
+    "temperature": 36.5,
+    "oxygen": 98,
+    "status": "normal"
+  },
+  {
+    "id": 6,
+    "date": "2024-01-15T16:45:00",
+    "heartRate": 78,
+    "temperature": 36.8,
+    "oxygen": 97,
+    "stressScore": 42,
+    "status": "normal"
+  },
+  {
+    "id": 7,
+    "date": "2024-01-15T18:20:00",
+    "heartRate": 65,
+    "temperature": 36.3,
+    "oxygen": 99,
+    "stressScore": 25,
+    "status": "normal"
+  },
+  {
+    "id": 8,
+    "date": "2024-01-15T20:00:00",
+    "heartRate": 88,
+    "temperature": 37.1,
+    "oxygen": 95,
+    "stressScore": 68,
+    "status": "alert"
+  },
+  {
+    "id": 9,
+    "date": "2024-01-15T22:30:00",
+    "heartRate": 72,
+    "temperature": 36.6,
+    "oxygen": 98,
+    "status": "normal"
+  },
+  {
+    "id": 10,
+    "date": "2024-01-16T07:00:00",
+    "heartRate": 68,
+    "temperature": 36.4,
+    "oxygen": 99,
+    "status": "normal"
+  },
+  {
+    "id": 11,
+    "date": "2024-01-16T09:30:00",
+    "heartRate": 74,
+    "temperature": 36.7,
+    "oxygen": 97,
+    "stressScore": 40,
+    "status": "normal"
+  },
+  {
+    "id": 12,
+    "date": "2024-01-16T12:00:00",
+    "heartRate": 80,
+    "temperature": 36.9,
+    "oxygen": 96,
+    "stressScore": 52,
+    "status": "warning"
+  },
+  {
+    "id": 13,
+    "date": "2024-01-16T15:15:00",
+    "heartRate": 70,
+    "temperature": 36.5,
+    "oxygen": 98,
+    "status": "normal"
+  },
+  {
+    "id": 14,
+    "date": "2024-01-16T17:45:00",
+    "heartRate": 76,
+    "temperature": 36.6,
+    "oxygen": 98,
+    "stressScore": 38,
+    "status": "normal"
+  },
+  {
+    "id": 15,
+    "date": "2024-01-16T19:30:00",
+    "heartRate": 85,
+    "temperature": 37.2,
+    "oxygen": 94,
+    "stressScore": 75,
+    "status": "alert"
+  }
+]
+
